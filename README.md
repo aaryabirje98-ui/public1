@@ -1,2 +1,1 @@
-# public1
-this is my first public
+This repository is created for learning GitHub Basics.
